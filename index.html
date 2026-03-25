@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Postres</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>Dulce Tentación</h1>
+    <nav>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  
+  <section id="catalogo">
+    <h2>Nuestros Postres</h2>
+    <div class="filtros">
+  <button class="filtro-btn activo" data-filtro="todos">Todos</button>
+  <button class="filtro-btn" data-filtro="pastel">Pasteles</button>
+  <button class="filtro-btn" data-filtro="flan">Flanes</button>
+  <button class="filtro-btn" data-filtro="cupcake">Cupcakes</button>
+
+  <select id="filtro-precio">
+    <option value="todos">Precio: todos</option>
+    <option value="menos">Menor a mayor</option>
+    <option value="mayor">Mayor a menor</option>
+  </select>
+</div>
+    <div class="catalogo-grid">
+
+    <div class="tarjeta" data-categoria="pastel" data-precio="180">
+        <img src="https://www.cocinadelirante.com/800x600/filters:format(webp):quality(75)/sites/default/files/images/2023/08/receta-de-pastel-de-chocolate-facil.jpg" alt="Pastel de Chocolate">
+        <h3>Pastel De Chocolate</h3>
+        <p>Suave y esponjoso con cobertura de ganache.</p>
+        <span class="precio">$180</span>
+        <button class="btn-agregar" data-id="1" data-nombre="Pastel De Chocolate" data-precio="180">
+            Agregar al carrito
+        </button>
+    </div>
+    
+    <div class="tarjeta" data-categoria="flan" data-precio="150">   
+        <img src="https://peopleenespanol.com/thmb/pBjjGnmRLuhiPv5bAN6-MhhQZqY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/flan-napolitano-tradicional-2000-56d3d74137b34a0f992b5746b7cc1e38.jpg" alt="Flan napolitano">
+        <h3>Flan napolitano</h3>
+        <p>Clásico con base de galleta y fresas frescas.</p>
+        <span class="precio">$150</span>
+        <button class="btn-agregar" data-id="2" data-nombre="Flan napolitano" data-precio="150">
+            Agregar al carrito
+         </div>
+
+
+    </div>
+    </section>
+
+  <section id="galeria">
+    <h2>Galería</h2>
+    <div class="galeria-grid">
+
+         <div class="galeria-item">
+      <img src="https://www.cocinadelirante.com/800x600/filters:format(webp):quality(75)/sites/default/files/images/2023/08/receta-de-pastel-de-chocolate-facil.jpg" alt="Pastel de chocolate">
+    </div>
+        <div class="galeria-item">
+        <img src="https://peopleenespanol.com/thmb/pBjjGnmRLuhiPv5bAN6-MhhQZqY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/flan-napolitano-tradicional-2000-56d3d74137b34a0f992b5746b7cc1e38.jpg" alt="Flan napolitano">
+         </div>
+
+
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer id="contacto">
+    <p>📍 Guadalajara, Jalisco | 📞 33-2651-9477</p>
+  </footer>
+
+<div id="carrito-icono">
+  🛒 <span id="carrito-contador">0</span>
+</div>
+
+<!-- Panel del carrito -->
+<div id="carrito-panel">
+  <h3>Tu Carrito</h3>
+  <ul id="carrito-lista"></ul>
+  <p id="carrito-total">Total: $0</p>
+  <button id="btn-comprar">Comprar ahora</button>
+  <button id="btn-vaciar">Vaciar carrito</button>
+</div>
+
+  <div id="lightbox">
+  <span id="cerrar">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script src="js/main.js"></script>
+</body>
+
+</body>
+</html>
